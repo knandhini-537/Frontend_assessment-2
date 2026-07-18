@@ -1,0 +1,11 @@
+- [x] Create Contexts (`AuthContext.jsx` and `SavedRecipesContext.jsx`)
+- [x] Create `ProtectedRoute.jsx` wrapper
+- [x] Set up global and component styles (`index.css` and `App.css`)
+- [x] Implement `SignInPage.jsx`
+- [x] Implement `FoodCard.jsx`
+- [x] Implement `MenuPage.jsx`
+- [x] Implement `FoodDetailPage.jsx`
+- [x] Implement `SavedRecipesPage.jsx`
+- [x] Implement `NotFoundPage.jsx`
+- [x] Wire up routing in `App.jsx` and `main.jsx`
+- [x] Verify functionality (Authentication, Filtering, Saving, Responsive Layouts)
